@@ -1,0 +1,6 @@
+{
+  "name": "ELSA Café",
+  "description": "A premium, modern, aesthetic website for ELSA Café, combining Scandinavian minimalism with warm coffeehouse vibes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+
+  --color-cream: #F8F5F2;
+  --color-coffee-dark: #3E2723;
+  --color-coffee-medium: #5C4033;
+  --color-coffee-light: #8D6E63;
+  --color-beige-dark: #C4A484;
+  --color-beige-light: #D8C3A5;
+  --color-charcoal: #2E2E2E;
+  --color-olive: #606C38;
+  --color-olive-light: #DDA15E;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-sans antialiased bg-cream text-charcoal transition-colors duration-500 overflow-x-hidden;
+  }
+}
+
+/* Custom Glassmorphism styles */
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.dark .glass {
+  background: rgba(28, 28, 28, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Scroll progress bar */
+#scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 4px;
+  background: linear-gradient(to right, #5C4033, #D8C3A5);
+  z-index: 100;
+  width: 0%;
+  transition: width 0.1s ease-out;
+}
+
